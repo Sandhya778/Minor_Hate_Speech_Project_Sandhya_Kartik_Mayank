@@ -1,0 +1,566 @@
+{
+  "gender_1": {
+    "label": "other_cyberbullying",
+    "confidence": 56.46,
+    "emoji": "\u26a0\ufe0f",
+    "color": "#FFEAA7",
+    "description": "General cyberbullying",
+    "all_probs": {
+      "age": {
+        "probability": 0.43,
+        "emoji": "\ud83d\udc74",
+        "color": "#FF6B6B",
+        "desc": "Age-based bullying"
+      },
+      "ethnicity": {
+        "probability": 0.47,
+        "emoji": "\ud83c\udf0d",
+        "color": "#4ECDC4",
+        "desc": "Ethnicity/race-based hate"
+      },
+      "gender": {
+        "probability": 7.17,
+        "emoji": "\u26a7",
+        "color": "#45B7D1",
+        "desc": "Gender-based harassment"
+      },
+      "not_cyberbullying": {
+        "probability": 34.31,
+        "emoji": "\u2705",
+        "color": "#96CEB4",
+        "desc": "Safe / Not harmful"
+      },
+      "other_cyberbullying": {
+        "probability": 56.46,
+        "emoji": "\u26a0\ufe0f",
+        "color": "#FFEAA7",
+        "desc": "General cyberbullying"
+      },
+      "religion": {
+        "probability": 1.16,
+        "emoji": "\ud83d\udd4c",
+        "color": "#DDA0DD",
+        "desc": "Religion-based hate speech"
+      }
+    },
+    "is_harmful": true,
+    "cleaned_text": "hate women sluts"
+  },
+  "gender_2": {
+    "label": "gender",
+    "confidence": 83.08,
+    "emoji": "\u26a7",
+    "color": "#45B7D1",
+    "description": "Gender-based harassment",
+    "all_probs": {
+      "age": {
+        "probability": 0.04,
+        "emoji": "\ud83d\udc74",
+        "color": "#FF6B6B",
+        "desc": "Age-based bullying"
+      },
+      "ethnicity": {
+        "probability": 0.03,
+        "emoji": "\ud83c\udf0d",
+        "color": "#4ECDC4",
+        "desc": "Ethnicity/race-based hate"
+      },
+      "gender": {
+        "probability": 83.08,
+        "emoji": "\u26a7",
+        "color": "#45B7D1",
+        "desc": "Gender-based harassment"
+      },
+      "not_cyberbullying": {
+        "probability": 6.32,
+        "emoji": "\u2705",
+        "color": "#96CEB4",
+        "desc": "Safe / Not harmful"
+      },
+      "other_cyberbullying": {
+        "probability": 10.38,
+        "emoji": "\u26a0\ufe0f",
+        "color": "#FFEAA7",
+        "desc": "General cyberbullying"
+      },
+      "religion": {
+        "probability": 0.16,
+        "emoji": "\ud83d\udd4c",
+        "color": "#DDA0DD",
+        "desc": "Religion-based hate speech"
+      }
+    },
+    "is_harmful": true,
+    "cleaned_text": "typical female driver fail"
+  },
+  "age_1": {
+    "label": "other_cyberbullying",
+    "confidence": 54.02,
+    "emoji": "\u26a0\ufe0f",
+    "color": "#FFEAA7",
+    "description": "General cyberbullying",
+    "all_probs": {
+      "age": {
+        "probability": 0.21,
+        "emoji": "\ud83d\udc74",
+        "color": "#FF6B6B",
+        "desc": "Age-based bullying"
+      },
+      "ethnicity": {
+        "probability": 0.24,
+        "emoji": "\ud83c\udf0d",
+        "color": "#4ECDC4",
+        "desc": "Ethnicity/race-based hate"
+      },
+      "gender": {
+        "probability": 3.85,
+        "emoji": "\u26a7",
+        "color": "#45B7D1",
+        "desc": "Gender-based harassment"
+      },
+      "not_cyberbullying": {
+        "probability": 40.92,
+        "emoji": "\u2705",
+        "color": "#96CEB4",
+        "desc": "Safe / Not harmful"
+      },
+      "other_cyberbullying": {
+        "probability": 54.02,
+        "emoji": "\u26a0\ufe0f",
+        "color": "#FFEAA7",
+        "desc": "General cyberbullying"
+      },
+      "religion": {
+        "probability": 0.76,
+        "emoji": "\ud83d\udd4c",
+        "color": "#DDA0DD",
+        "desc": "Religion-based hate speech"
+      }
+    },
+    "is_harmful": true,
+    "cleaned_text": "old people slow"
+  },
+  "age_2": {
+    "label": "other_cyberbullying",
+    "confidence": 58.98,
+    "emoji": "\u26a0\ufe0f",
+    "color": "#FFEAA7",
+    "description": "General cyberbullying",
+    "all_probs": {
+      "age": {
+        "probability": 0.24,
+        "emoji": "\ud83d\udc74",
+        "color": "#FF6B6B",
+        "desc": "Age-based bullying"
+      },
+      "ethnicity": {
+        "probability": 0.37,
+        "emoji": "\ud83c\udf0d",
+        "color": "#4ECDC4",
+        "desc": "Ethnicity/race-based hate"
+      },
+      "gender": {
+        "probability": 3.17,
+        "emoji": "\u26a7",
+        "color": "#45B7D1",
+        "desc": "Gender-based harassment"
+      },
+      "not_cyberbullying": {
+        "probability": 36.49,
+        "emoji": "\u2705",
+        "color": "#96CEB4",
+        "desc": "Safe / Not harmful"
+      },
+      "other_cyberbullying": {
+        "probability": 58.98,
+        "emoji": "\u26a0\ufe0f",
+        "color": "#FFEAA7",
+        "desc": "General cyberbullying"
+      },
+      "religion": {
+        "probability": 0.76,
+        "emoji": "\ud83d\udd4c",
+        "color": "#DDA0DD",
+        "desc": "Religion-based hate speech"
+      }
+    },
+    "is_harmful": true,
+    "cleaned_text": "boomer useless"
+  },
+  "religion_1": {
+    "label": "not_cyberbullying",
+    "confidence": 37.87,
+    "emoji": "\u2705",
+    "color": "#96CEB4",
+    "description": "Safe / Not harmful",
+    "all_probs": {
+      "age": {
+        "probability": 0.59,
+        "emoji": "\ud83d\udc74",
+        "color": "#FF6B6B",
+        "desc": "Age-based bullying"
+      },
+      "ethnicity": {
+        "probability": 0.88,
+        "emoji": "\ud83c\udf0d",
+        "color": "#4ECDC4",
+        "desc": "Ethnicity/race-based hate"
+      },
+      "gender": {
+        "probability": 6.96,
+        "emoji": "\u26a7",
+        "color": "#45B7D1",
+        "desc": "Gender-based harassment"
+      },
+      "not_cyberbullying": {
+        "probability": 37.87,
+        "emoji": "\u2705",
+        "color": "#96CEB4",
+        "desc": "Safe / Not harmful"
+      },
+      "other_cyberbullying": {
+        "probability": 25.33,
+        "emoji": "\u26a0\ufe0f",
+        "color": "#FFEAA7",
+        "desc": "General cyberbullying"
+      },
+      "religion": {
+        "probability": 28.37,
+        "emoji": "\ud83d\udd4c",
+        "color": "#DDA0DD",
+        "desc": "Religion-based hate speech"
+      }
+    },
+    "is_harmful": false,
+    "cleaned_text": "kill allah false"
+  },
+  "religion_2": {
+    "label": "religion",
+    "confidence": 64.53,
+    "emoji": "\ud83d\udd4c",
+    "color": "#DDA0DD",
+    "description": "Religion-based hate speech",
+    "all_probs": {
+      "age": {
+        "probability": 0.07,
+        "emoji": "\ud83d\udc74",
+        "color": "#FF6B6B",
+        "desc": "Age-based bullying"
+      },
+      "ethnicity": {
+        "probability": 0.21,
+        "emoji": "\ud83c\udf0d",
+        "color": "#4ECDC4",
+        "desc": "Ethnicity/race-based hate"
+      },
+      "gender": {
+        "probability": 1.16,
+        "emoji": "\u26a7",
+        "color": "#45B7D1",
+        "desc": "Gender-based harassment"
+      },
+      "not_cyberbullying": {
+        "probability": 27.9,
+        "emoji": "\u2705",
+        "color": "#96CEB4",
+        "desc": "Safe / Not harmful"
+      },
+      "other_cyberbullying": {
+        "probability": 6.14,
+        "emoji": "\u26a0\ufe0f",
+        "color": "#FFEAA7",
+        "desc": "General cyberbullying"
+      },
+      "religion": {
+        "probability": 64.53,
+        "emoji": "\ud83d\udd4c",
+        "color": "#DDA0DD",
+        "desc": "Religion-based hate speech"
+      }
+    },
+    "is_harmful": true,
+    "cleaned_text": "muslim terror"
+  },
+  "ethnicity_1": {
+    "label": "other_cyberbullying",
+    "confidence": 47.24,
+    "emoji": "\u26a0\ufe0f",
+    "color": "#FFEAA7",
+    "description": "General cyberbullying",
+    "all_probs": {
+      "age": {
+        "probability": 0.9,
+        "emoji": "\ud83d\udc74",
+        "color": "#FF6B6B",
+        "desc": "Age-based bullying"
+      },
+      "ethnicity": {
+        "probability": 2.24,
+        "emoji": "\ud83c\udf0d",
+        "color": "#4ECDC4",
+        "desc": "Ethnicity/race-based hate"
+      },
+      "gender": {
+        "probability": 9.16,
+        "emoji": "\u26a7",
+        "color": "#45B7D1",
+        "desc": "Gender-based harassment"
+      },
+      "not_cyberbullying": {
+        "probability": 38.37,
+        "emoji": "\u2705",
+        "color": "#96CEB4",
+        "desc": "Safe / Not harmful"
+      },
+      "other_cyberbullying": {
+        "probability": 47.24,
+        "emoji": "\u26a0\ufe0f",
+        "color": "#FFEAA7",
+        "desc": "General cyberbullying"
+      },
+      "religion": {
+        "probability": 2.1,
+        "emoji": "\ud83d\udd4c",
+        "color": "#DDA0DD",
+        "desc": "Religion-based hate speech"
+      }
+    },
+    "is_harmful": true,
+    "cleaned_text": "black thug"
+  },
+  "ethnicity_2": {
+    "label": "other_cyberbullying",
+    "confidence": 43.31,
+    "emoji": "\u26a0\ufe0f",
+    "color": "#FFEAA7",
+    "description": "General cyberbullying",
+    "all_probs": {
+      "age": {
+        "probability": 0.27,
+        "emoji": "\ud83d\udc74",
+        "color": "#FF6B6B",
+        "desc": "Age-based bullying"
+      },
+      "ethnicity": {
+        "probability": 0.28,
+        "emoji": "\ud83c\udf0d",
+        "color": "#4ECDC4",
+        "desc": "Ethnicity/race-based hate"
+      },
+      "gender": {
+        "probability": 13.28,
+        "emoji": "\u26a7",
+        "color": "#45B7D1",
+        "desc": "Gender-based harassment"
+      },
+      "not_cyberbullying": {
+        "probability": 41.8,
+        "emoji": "\u2705",
+        "color": "#96CEB4",
+        "desc": "Safe / Not harmful"
+      },
+      "other_cyberbullying": {
+        "probability": 43.31,
+        "emoji": "\u26a0\ufe0f",
+        "color": "#FFEAA7",
+        "desc": "General cyberbullying"
+      },
+      "religion": {
+        "probability": 1.06,
+        "emoji": "\ud83d\udd4c",
+        "color": "#DDA0DD",
+        "desc": "Religion-based hate speech"
+      }
+    },
+    "is_harmful": true,
+    "cleaned_text": "chink eyes"
+  },
+  "other_1": {
+    "label": "other_cyberbullying",
+    "confidence": 52.75,
+    "emoji": "\u26a0\ufe0f",
+    "color": "#FFEAA7",
+    "description": "General cyberbullying",
+    "all_probs": {
+      "age": {
+        "probability": 0.23,
+        "emoji": "\ud83d\udc74",
+        "color": "#FF6B6B",
+        "desc": "Age-based bullying"
+      },
+      "ethnicity": {
+        "probability": 0.25,
+        "emoji": "\ud83c\udf0d",
+        "color": "#4ECDC4",
+        "desc": "Ethnicity/race-based hate"
+      },
+      "gender": {
+        "probability": 4.43,
+        "emoji": "\u26a7",
+        "color": "#45B7D1",
+        "desc": "Gender-based harassment"
+      },
+      "not_cyberbullying": {
+        "probability": 41.43,
+        "emoji": "\u2705",
+        "color": "#96CEB4",
+        "desc": "Safe / Not harmful"
+      },
+      "other_cyberbullying": {
+        "probability": 52.75,
+        "emoji": "\u26a0\ufe0f",
+        "color": "#FFEAA7",
+        "desc": "General cyberbullying"
+      },
+      "religion": {
+        "probability": 0.9,
+        "emoji": "\ud83d\udd4c",
+        "color": "#DDA0DD",
+        "desc": "Religion-based hate speech"
+      }
+    },
+    "is_harmful": true,
+    "cleaned_text": "go kill"
+  },
+  "other_2": {
+    "label": "other_cyberbullying",
+    "confidence": 53.81,
+    "emoji": "\u26a0\ufe0f",
+    "color": "#FFEAA7",
+    "description": "General cyberbullying",
+    "all_probs": {
+      "age": {
+        "probability": 0.16,
+        "emoji": "\ud83d\udc74",
+        "color": "#FF6B6B",
+        "desc": "Age-based bullying"
+      },
+      "ethnicity": {
+        "probability": 0.14,
+        "emoji": "\ud83c\udf0d",
+        "color": "#4ECDC4",
+        "desc": "Ethnicity/race-based hate"
+      },
+      "gender": {
+        "probability": 6.43,
+        "emoji": "\u26a7",
+        "color": "#45B7D1",
+        "desc": "Gender-based harassment"
+      },
+      "not_cyberbullying": {
+        "probability": 39.11,
+        "emoji": "\u2705",
+        "color": "#96CEB4",
+        "desc": "Safe / Not harmful"
+      },
+      "other_cyberbullying": {
+        "probability": 53.81,
+        "emoji": "\u26a0\ufe0f",
+        "color": "#FFEAA7",
+        "desc": "General cyberbullying"
+      },
+      "religion": {
+        "probability": 0.35,
+        "emoji": "\ud83d\udd4c",
+        "color": "#DDA0DD",
+        "desc": "Religion-based hate speech"
+      }
+    },
+    "is_harmful": true,
+    "cleaned_text": "fat pig ugly"
+  },
+  "safe_1": {
+    "label": "other_cyberbullying",
+    "confidence": 55.61,
+    "emoji": "\u26a0\ufe0f",
+    "color": "#FFEAA7",
+    "description": "General cyberbullying",
+    "all_probs": {
+      "age": {
+        "probability": 0.05,
+        "emoji": "\ud83d\udc74",
+        "color": "#FF6B6B",
+        "desc": "Age-based bullying"
+      },
+      "ethnicity": {
+        "probability": 0.06,
+        "emoji": "\ud83c\udf0d",
+        "color": "#4ECDC4",
+        "desc": "Ethnicity/race-based hate"
+      },
+      "gender": {
+        "probability": 1.9,
+        "emoji": "\u26a7",
+        "color": "#45B7D1",
+        "desc": "Gender-based harassment"
+      },
+      "not_cyberbullying": {
+        "probability": 42.21,
+        "emoji": "\u2705",
+        "color": "#96CEB4",
+        "desc": "Safe / Not harmful"
+      },
+      "other_cyberbullying": {
+        "probability": 55.61,
+        "emoji": "\u26a0\ufe0f",
+        "color": "#FFEAA7",
+        "desc": "General cyberbullying"
+      },
+      "religion": {
+        "probability": 0.18,
+        "emoji": "\ud83d\udd4c",
+        "color": "#DDA0DD",
+        "desc": "Religion-based hate speech"
+      }
+    },
+    "is_harmful": true,
+    "cleaned_text": "nice weather today"
+  },
+  "safe_2": {
+    "label": "other_cyberbullying",
+    "confidence": 56.76,
+    "emoji": "\u26a0\ufe0f",
+    "color": "#FFEAA7",
+    "description": "General cyberbullying",
+    "all_probs": {
+      "age": {
+        "probability": 0.11,
+        "emoji": "\ud83d\udc74",
+        "color": "#FF6B6B",
+        "desc": "Age-based bullying"
+      },
+      "ethnicity": {
+        "probability": 0.13,
+        "emoji": "\ud83c\udf0d",
+        "color": "#4ECDC4",
+        "desc": "Ethnicity/race-based hate"
+      },
+      "gender": {
+        "probability": 2.82,
+        "emoji": "\u26a7",
+        "color": "#45B7D1",
+        "desc": "Gender-based harassment"
+      },
+      "not_cyberbullying": {
+        "probability": 39.89,
+        "emoji": "\u2705",
+        "color": "#96CEB4",
+        "desc": "Safe / Not harmful"
+      },
+      "other_cyberbullying": {
+        "probability": 56.76,
+        "emoji": "\u26a0\ufe0f",
+        "color": "#FFEAA7",
+        "desc": "General cyberbullying"
+      },
+      "religion": {
+        "probability": 0.3,
+        "emoji": "\ud83d\udd4c",
+        "color": "#DDA0DD",
+        "desc": "Religion-based hate speech"
+      }
+    },
+    "is_harmful": true,
+    "cleaned_text": "love family"
+  }
+}
